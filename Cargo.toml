@@ -1,0 +1,40 @@
+[package]
+name = "rdb"
+version = "0.0.0"
+edition = "2024"
+publish = false
+default-run = "rdb"
+description = "A learning-oriented, read-only SQLite file reader and mini VDBE in pure Rust"
+
+[features]
+default = ["stage-00"]
+stage-00 = []
+stage-01 = ["stage-00"]
+stage-02 = ["stage-01"]
+stage-03 = ["stage-02"]
+stage-04 = ["stage-03"]
+stage-05 = ["stage-04"]
+stage-06 = ["stage-05"]
+stage-07 = ["stage-06"]
+stage-08 = ["stage-07"]
+stage-09 = ["stage-08"]
+stage-10 = ["stage-09"]
+stage-11 = ["stage-10"]
+stage-12 = ["stage-11"]
+stage-13 = ["stage-12"]
+stage-14 = ["stage-13"]
+stage-15 = ["stage-14"]
+stage-16 = ["stage-15"]
+stage-17 = ["stage-16"]
+stage-18 = ["stage-17"]
+stage-19 = ["stage-18"]
+stage-20 = ["stage-19"]
+stage-21 = ["stage-20"]
+stage-22 = ["stage-21"]
+stage-23 = ["stage-22"]
+oracle-tests = ["stage-17"]
+
+[dev-dependencies]
+rusqlite = { version = "0.37.0", features = ["bundled"] }
+tempfile = "3.21.0"
+wait-timeout = "0.2.1"
